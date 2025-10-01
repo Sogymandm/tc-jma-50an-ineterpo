@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ACERCA DE INETERPO</title>
+  <link rel="icon" href="Imagenes/IconSchool.png" type="image/png" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estiloindex.css" />
+</head>
+<body>
+  <header class="header" role="banner">
+    <div class="header-inner container">
+      <a href="#inicio" class="brand" aria-label="Inicio INETERPO">
+        <span class="brand-text">INETERPO</span>
+      </a>
+
+      <nav class="nav" role="navigation" aria-label="Navegación principal">
+        <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mainMenu">
+          <span class="burger"></span>
+        </button>
+
+        <ul id="mainMenu" class="nav-list">
+          <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+          <li><a href="#introduccion" class="nav-link">Introducción</a></li>
+          <li><a href="#galeria" class="nav-link">Galería</a></li>
+          <li><a href="#cortos" class="nav-link">Videos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO / INICIO -->
+    <section id="inicio" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content fade-in">
+          <h1 class="hero-title">Institución Técnica Comercial<br><span>Teófilo Roberto Potes</span></h1>
+          <p class="lead">
+            Esta página fue creada por Jose Andrés Ángulo Mosquera y Mayra Alexandra Alomia para dar a conocer
+            como fue el colegio tiempo atrás, y dar nostalgia hacia ese pasado. También dar a conocer la historia
+            del colegio y como ha cambiado a lo largo del tiempo.
+          </p>
+          <div class="hero-actions">
+            <a href="#introduccion" class="btn">Leer Introducción</a>
+            <a href="#galeria" class="btn ghost">Ver Galería</a>
+          </div>
+        </div>
+
+        <div class="hero-media fade-in">
+          <div class="card-photo">
+            <img src="Imagenes/ineterpo.png" alt="INETERPO vista aérea" loading="lazy" />
+            <div class="photo-accent"></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-divider" aria-hidden="true"></div>
+    </section>
+
+    <!-- INTRODUCCIÓN -->
+    <section id="introduccion" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Introducción</h2>
+          <div class="line-deco"></div>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card fade-in">
+            <h3>Historia</h3>
+            <p>
+              El Instituto Comercial Teófilo Roberto Potes fue creado en 1975 como satélite del Liceo Femenino del Pacífico, impulsado por el doctor Eusebio Muñoz Perea y con sede inicial en aulas prestadas por la escuela Luis Ablanque de la Plata y el Seminario San Buenaventura. En 1976 obtuvo aprobación de la Básica Secundaria y en 1978 del ciclo completo de 6º a 11º, consolidándose como líder en formación comercial. A lo largo de los años entregó múltiples promociones de bachilleres, muchos hoy profesionales y ejecutivos. En 1993 fue ratificado por su calidad académica y en 2000 nació la “Unidad Docente Instituto Comercial Teófilo Roberto Potes”. Tras una propuesta de fusión presentada en 1997, en el 2000 se oficializó la reorganización institucional. Actualmente la institución ofrece los niveles de Preescolar, Básica Primaria, Básica Secundaria y Media Técnica Comercial en Buenaventura.
+            </p>
+          </article>
+
+          <article class="card fade-in">
+            <h3>Misión y Valores</h3>
+            <p>
+              La Institución Educativa Técnica Comercial Teófilo Roberto Potes busca formar egresados con valores, pensamiento crítico y capacidad para transformar la sociedad, proyectándose como ciudadanos éticos con desarrollo intelectual y tecnológico. Su misión es brindar una educación integral en valores humanos y respeto por el medio ambiente, mediante metodologías que potencien las capacidades de los estudiantes con apoyo de la comunidad educativa y entidades sociales. Su filosofía se centra en la dignidad humana, la verdad, la justicia y la participación democrática, formando individuos responsables, solidarios y con compromiso social. Fundada el 28 de noviembre de 1975 por Nelly Silva de Yung, la institución está ubicada en el barrio Bellavista de Buenaventura, atiende más de 4.000 estudiantes en jornada mañana, tarde y noche, con modalidad técnica en Comercio, reconocida oficialmente desde 1999 y registrada con códigos ICFES 018036 y DANE 176109001806.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Galería</h2>
+          <div class="line-deco"></div>
+        </div>
+
+        <div class="gallery" aria-live="polite">
+          <!-- cada .gallery-item contiene data-full para lightbox -->
+          <figure class="gallery-item fade-in" tabindex="0" role="button" data-full="Imagenes/ineterpo.png">
+            <img src="Imagenes/ineterpo.png" alt="INETERPO actual" loading="lazy">
+          </figure>
+
+          <figure class="gallery-item fade-in" tabindex="0" role="button" data-full="Imagenes/zonas.png">
+            <img src="Imagenes/zonas.png" alt="Zonas verdes" loading="lazy">
+          </figure>
+
+          <figure class="gallery-item fade-in" tabindex="0" role="button" data-full="Imagenes/zonas verdes.png">
+            <img src="Imagenes/zonas verdes.png" alt="Zonas verdes 2" loading="lazy">
+          </figure>
+
+          <figure class="gallery-item fade-in" tabindex="0" role="button" data-full="Imagenes/construcción.png">
+            <img src="Imagenes/construcción.png" alt="Construcción" loading="lazy">
+          </figure>
+
+          <figure class="gallery-item fade-in" tabindex="0" role="button" data-full="Imagenes/uniforme antes.png">
+            <img src="Imagenes/uniforme antes.png" alt="Uniforme antiguo" loading="lazy">
+          </figure>
+
+          <figure class="gallery-item fade-in" tabindex="0" role="button" data-full="Imagenes/CanchaActualmente.png">
+            <img src="Imagenes/CanchaActualmente.png" alt="Cancha" loading="lazy">
+          </figure>
+
+          <figure class="gallery-item fade-in" tabindex="0" role="button" data-full="Imagenes/EntradaActual.png">
+            <img src="Imagenes/EntradaActual.png" alt="Entrada colegio" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORTOS / VIDEOS -->
+    <section id="cortos" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Videos</h2>
+          <div class="line-deco"></div>
+        </div>
+
+        <div class="video-grid">
+          <div class="video-card fade-in">
+            <div class="embed">
+              <iframe src="" title="Video historia INETERPO" allowfullscreen loading="lazy"></iframe>
+            </div>
+            <h4>Video 1</h4>
+            <p class="muted">Encuesta hecha para conocer de como era el colegio antes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Galería ampliada">
+    <button id="lbClose" class="lb-close" aria-label="Cerrar">✕</button>
+    <img id="lbImage" src="" alt="">
+    <div id="lbCaption" class="lb-caption"></div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
